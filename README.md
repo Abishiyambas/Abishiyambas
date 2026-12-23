@@ -8,7 +8,7 @@ I'm passionate about building modern software solutions ranging from desktop app
 
 ## 🌐 Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abishiyam_Baskaran-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abishiyam-baskaran-8441a2221/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abishiyam_Baskaran-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abishiyambaskaran/)
 
 ---
 
